@@ -1,0 +1,17 @@
+.box{
+    width: 200px;
+    height: 100px;
+    background-color: red;
+    transition-property: width,height,background-color;
+    transition-duration: 2s,2s,5s;
+    /* transition-delay: 2s; */
+    transition-timing-function:ease-in-out ;
+}
+
+.box:hover{
+    width: 400px; 
+    height: 200px;
+    background-color: yellow;
+    /* transform: rotate(10px);
+    transform: rotate(120deg);
+} */
